@@ -431,5 +431,5 @@ textView.setText("이것은 TextView입니다.");
 중간에 예제로 나온 예제 4-3(간단 계산기)를 제작해보았다.    
 간단히 숫자 2개를 입력받아 더하기, 빼기, 곱하기, 나누기, 나머지 연산을 하고 그 값을 맨 밑에 표시하는 앱이다. 그래서 EditText 2개, Button 5개, TextView 1개가 필요하다.
 
-
+![20171008-01](https://raw.githubusercontent.com/Jaram2017/Android_findpeople/JuWon/Wiki_Images/20171008-01.jpg)    
 [Example4-3의 스크린샷]
