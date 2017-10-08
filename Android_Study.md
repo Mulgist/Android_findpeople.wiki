@@ -2,16 +2,16 @@
 
 [TOC]    
 ## 목    차
-01. [공부 책](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON/_edit#%EB%AA%A9----%EC%B0%A8)
-02. [2017-09-03](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-03)
-03. [2017-09-06](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-06)
-04. [2017-09-10](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-10)
-05. [2017-09-11](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-11)
-06. [2017-09-12](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-12)
-07. [2017-09-25](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-25)
-08. [2017-09-29](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-09-29)
-09. [2017-10-01](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-01)
-10. [2017-10-08](https://github.com/Jaram2017/android-findpeople/wiki/Android_JUWON#2017-10-08)
+01. [공부 책](https://github.com/Mulgist/Android_findpeople/wiki/Android_Study#%EA%B3%B5%EB%B6%80-%EC%B1%85)
+02. [2017-09-03](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-03)
+03. [2017-09-06](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-06)
+04. [2017-09-10](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-10)
+05. [2017-09-11](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-11)
+06. [2017-09-12](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-12)
+07. [2017-09-25](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-25)
+08. [2017-09-29](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-09-29)
+09. [2017-10-01](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-10-01)
+10. [2017-10-08](https://github.com/Mulgist/Android_findpeople/wiki/Android_JUWON#2017-10-08)
 
 ## 공부 책
 1. XML : XML 프로그래밍: 체계적으로 배우는 XML 원리와 응용, 한빛아카데미 (ISBN: 979-11-5664-181-0)
